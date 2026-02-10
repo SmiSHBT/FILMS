@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+.films{
+    width: 1166px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    overflow-y: scroll;
+}
+
+.film-card{
+    position: relative;
+    width: 255px;
+    height: 301px;
+    border-radius: 20px;
+    border: 1px solid #969696;
+    overflow: hidden;
+}
+
+.film-info{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 86px;
+    background: linear-gradient(to right bottom, #FFFFFF 0%, #FFFFFF00 100%);
+    padding: 16px 0 0 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2px;
+}
+
+.film-poster{
+    width: 100%;
+    height: 215px;
+    object-fit: cover;
+}
+
+.film-title{
+    font-size: 16px;
+    font-weight: 600;
+    color: #000000;
+    line-height: 24px;
+    z-index: 3;
+}
+
+.film-overview{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    z-index: 3;
+}
+
+.film-release{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 16px;
+    z-index: 3;
+}
+
+.container{
+    width: 1440px;
+    height: 1024px;
+    position: relative;
+    margin: 0 auto;
+}
+
+aside{
+    width: 274px;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 100;
+    background-color: #21201E;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    padding: 44px 0 162.91px 40px;
+    box-shadow: 2px 0 90px #6100C266;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.aside__second-div{
+    display: flex;
+    flex-direction: column;
+}
+
+.aside__second-div a{
+    display: flex;
+    gap: 12px;
+    color: #FFFFFF;
+}
+
+.aside__second-div div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 33px;
+}
+
+.home{
+    font-weight: 700;
+}
+
+.middle-div{
+    margin-top: 122px;
+    margin-bottom: 257px;
+}
+
+.left-side{
+    width: 1166px;
+    height: 100%;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+header{
+    width: 1166px;
+    height: 455px;
+    background-image: url(./img/big-harry-potter-img.png);
+    position: relative;
+}
+
+.nav__main-ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav{
+    padding: 40px 47px 0 32px;
+}
+
+.nav__main-ul a{
+    color: #FFFFFF;
+    font-weight: 500;
+}
+
+.nav__first__small-ul{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav__second__small-ul{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.user-info{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header__film__info{
+    position: absolute;
+    bottom: 53px;
+    left: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+
+h1{
+    font-size: 32px;
+    color: #FFFFFF;
+    font-weight: 600;
+    line-height: 48px;
+}
+
+.header__film__info p{
+    font-size: 14px;
+    color: #FFFFFF;
+    line-height: 20px;
+    padding-top: 2px;
+}
+
+.header__links{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.watch-now{
+    padding: 17px 24px;
+    background-color: #6100C2;
+    border-radius: 14px;
+    color: #FFFFFF;
+    font-weight: 500;
+}
+
+.like-film{
+    padding: 15px;
+    background-image: linear-gradient(to right bottom, #FFFFFF, #FFFFFF00);
+    border-radius: 14px;
+}
+
+.films-section{
+    background-image: linear-gradient(to left, #37312A 49%, #191817 95%, #191817 100%);
+    height: 569px;
+    padding: 6px 0 136px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.films-section .films__h2{
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.films-section input{
+    width: 300px;
+    height: 46px;
+    padding-left: 10px;
+    border-radius: 16px;
+    border: none;
+    outline: none;
+    background: linear-gradient(to bottom right, #FFFFFF 0%, #FFFFFF00 100%);
+    backdrop-filter: blur(10px);
+}
